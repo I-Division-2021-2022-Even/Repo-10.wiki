@@ -1,5 +1,5 @@
 # Morning Alarm
-##  A. CLOCKY ALARM CLOCK
+## A. CLOCKY ALARM CLOCK
 ###  IMAGE 
 :![](https://m.media-amazon.com/images/I/71Y+pl+IXeL._AC_SX466_.jpg)
 ### WORKING :
@@ -27,21 +27,14 @@ At the first start, it will wait you to adjust clock's hour and then minute.
 When you adjust that, the clock will start to work and you will be allowed to adjust the alarm. Every time you pressed the encoder's 
 
 ### Components
-•	2 Arduino Pro Mini – Rs. 1000
-
-•	Red, green, and blue buttons – Rs.137
-
-•	Red, green, and blue led – Rs. 6
-
-•	EC11 Rotary encoder – Rs. 229
-
-•	Some cables
-
-•	Stripboard – Rs. 69
-
-•	Headers – Rs. 9
-
-•	3D printed parts
+* > 2 Arduino Pro Mini – Rs. 1000
+* > Red, green, and blue buttons – Rs.137
+* > Red, green, and blue led – Rs. 6
+* > EC11 Rotary encoder – Rs. 229
+* > Some cables
+* > Stripboard – Rs. 69
+* > Headers – Rs. 9
+* > 3D printed parts
 
 ### Circuit
 ![](https://content.instructables.com/ORIG/FKU/FU4H/K9D1SVOQ/FKUFU4HK9D1SVOQ.png?auto=webp&frame=1&width=1024&fit=bounds&md=6733bbfc6eebaff2c6049b00a73af23c)
