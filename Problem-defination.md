@@ -19,3 +19,14 @@
 ## OBJECTIVES
 
 | SL NO| OBJECTIVES|
+| -- | --|
+|1)|There should be a clock|
+|2)|The size of the clock should be small|
+|3)|The clock should be 5 minutes accurate|
+|4)|The clock should be user-friendly|
+|5)|The clock should be automatic|
+|6)|The clock should be digital|
+
+### ## PROBLEM DEFINATION 1.1
+
+Design a clock which is of small size and is 5 minutes accurate also it is user-friendly
