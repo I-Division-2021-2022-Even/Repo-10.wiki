@@ -18,3 +18,7 @@
 
 ## FUNCTION TREE
 
+![Screenshot (3)](https://user-images.githubusercontent.com/105232016/170477688-ba52408f-f297-4b14-9623-b52313bc2882.png)
+
+## MORPHOLOGICAL CHART
+
