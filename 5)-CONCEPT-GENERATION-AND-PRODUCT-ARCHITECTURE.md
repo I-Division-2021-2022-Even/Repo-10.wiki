@@ -25,12 +25,32 @@ Total |   | -2 | -11 | 0 | 20
 
 ### 2.Interaction Between Subsystems
 
+### 2.Interaction Between Subsystems
+
 |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
 |-----------|-----------|-----------|-----------|
-|Energy|NO|NO|NO|
+|Energy | no | no | no|
+|Data | yes | no | no|
+|Material | no | no | no|
+
+|SUBSYSTEM 2|SUBSYSTEM 1|SUBSYSTEM 3|SUBSYSYTEM 4|
+|-- | -- | -- | -- |
+|Energy | no | no | no|
+|Data | yes | yes | yes|
+|Material | no | no | no|
+
+|SUBSYSTEM 3|SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 4|
+| -- | -- | -- | -- |
+|Energy | no | no | no|
+|Data | no | yes | yes|
+|Material | no | no | no|
+
+|SUBSYSTEM 4|SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|
+| -- | -- | -- | -- |
+|Energy | no | no | no|
+|Data | no | yes | no|
+|Material | no | no | no|
 
 
 
-<!--EndFragment-->
-</body>
-</html>
+
