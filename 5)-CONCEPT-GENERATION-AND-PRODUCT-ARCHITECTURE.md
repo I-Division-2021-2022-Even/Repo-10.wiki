@@ -25,7 +25,7 @@ Total |   | -2 | -11 | 0 | 20
 
 ### 2.Interaction Between Subsystems
 
-### 2.Interaction Between Subsystems
+
 
 |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
 |-----------|-----------|-----------|-----------|
