@@ -16,8 +16,8 @@ https://en.wikipedia.org/wiki/Clock
 * > GEARS(HELPS FOR WHEELS)
 * > SMALL HORIZONTAL SLITS(WEIGHTS)
 
-# B. Morning alarm
-## Memory Puzzle Alarm clock
+
+## B.Memory Puzzle Alarm clock
 ![](https://content.instructables.com/ORIG/FNK/U2A3/K9D1SWJN/FNKU2A3K9D1SWJN.png?auto=webp&frame=1&width=580&fit=bounds&md=909bb745b8135545f354ba4503e5f484)
 ### Working
 This is an Alarm Puzzle Clock which means there is a little memory game you have to solve to stop the alarm from ringing!
@@ -41,6 +41,25 @@ When you adjust that, the clock will start to work and you will be allowed to ad
 
 ### Link
 https://www.instructables.com/Memory-Puzzle-Alarm-Clock/
+
+
+
+## C.Flying Alarm Clock
+![flying alarm clock](https://dinilu.co.uk/sites/dinilu.eu/files/imagecache/product_full/files/flying-alarm-clock-1.jpg)
+
+  
+### Working:
+This might be one of the coolest alarm clocks out there.A design which is  truly clever and effective.If you are one of those who are deep sleepers and keep snoozing their alarms,then this is what you need.The UFO alarm clock will force everyone to get up!
+
+### Components required:
+* >	Arduino or Arduino standalone,RS.1500
+* >	RTC DS1307 or DS3231,Rs.100
+* >	20x4 LCD I2C,Rs.300
+* >	4 buttons,Rs.20
+* >	Diodo led
+* >	1 Resistor 220 ohm,Rs.2
+* >	Piezzo Buzzer (from Arduino starter kit),Rs.1400
+* >	Wires,Rs.20
 
 
 
