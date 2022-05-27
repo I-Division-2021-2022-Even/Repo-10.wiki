@@ -21,6 +21,7 @@ Total |   | -2 | -11 | 0 | 20
 ## Product Architecture
 
 ### 1. Function Clustering
+![Screenshot (111)](https://user-images.githubusercontent.com/105253503/170656050-9be98972-0aab-4437-9477-b8d7eb1b9acd.png)
 
 ### 2.Interaction Between Subsystems
 
