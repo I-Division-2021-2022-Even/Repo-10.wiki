@@ -1,8 +1,8 @@
-# CONCEPT GENERATION AND PRODUCT ARCHITECHTURE
+# CONCEPT GENERATION AND PRODUCT ARCHITECTURE
 
 ## PUGH CHART
 
-|DESIGN OBJECTIVES|WEIGHTS|CLOCKY ALARM|PUZZLE ALARM|ROLLING WITH BALL LAUNCHER|ROLLING WITH BALL LAUNCHER(GUN MECHANISM)|
+|DESIGN OBJECTIVES|WEIGHTS|CLOCKY ALARM|PUZZLE ALARM|ROLLING WITH BALL LAUNCHER|BALL LAUNCHER(GUN MECHANISM) ALARM|
 | -- | -- | -- | -- | -- | -- |
 |Small size | 7 | (+) | (+) | Datum | (+)
 digital | 8 | 0 | 0 | Datum | (+)
@@ -29,27 +29,27 @@ Total |   | -2 | -11 | 0 | 20
 
 |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
 |-----------|-----------|-----------|-----------|
-|Energy | no | no | no|
-|Data | yes | no | no|
-|Material | no | no | no|
+|Energy | No | No | No|
+|Data | Yes | No | No|
+|Material | No | No | No|
 
 |SUBSYSTEM 2|SUBSYSTEM 1|SUBSYSTEM 3|SUBSYSYTEM 4|
 |-- | -- | -- | -- |
-|Energy | no | no | no|
-|Data | yes | yes | yes|
-|Material | no | no | no|
+|Energy | No | No | No|
+|Data | Yes | Yes | Yes|
+|Material | No | No | No|
 
 |SUBSYSTEM 3|SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 4|
 | -- | -- | -- | -- |
-|Energy | no | no | no|
-|Data | no | yes | yes|
-|Material | no | no | no|
+|Energy | No | No | No|
+|Data | No | Yes | Yes|
+|Material | No | No | No|
 
 |SUBSYSTEM 4|SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|
 | -- | -- | -- | -- |
-|Energy | no | no | no|
-|Data | no | yes | no|
-|Material | no | no | no|
+|Energy | No | No | No|
+|Data | No | Yes | No|
+|Material | No | No | No|
 
 
 
